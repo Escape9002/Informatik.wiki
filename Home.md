@@ -3,7 +3,7 @@
 See some Documentation on the projects!
 
 ## StartLearning 
-### Status: close to finish
+### Status: Finished
 First Project in School. Two Players can introduce them self and play a game against each other.
 The game consists of (a) simple Random function(s).
 
