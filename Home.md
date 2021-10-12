@@ -2,6 +2,8 @@
  
 See some Documentation on the projects!
 
+_(Ctrl + F11 starts everything!)_
+
 ## StartLearning 
 ### Status: Finished
 First Project in School. Two Players can introduce them self and play a game against each other.
