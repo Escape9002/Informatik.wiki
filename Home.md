@@ -4,7 +4,7 @@ See some Documentation on the projects!
 
 _(Ctrl + F11 starts everything!)_
 
-## StartLearning 
+## [StartLearning](https://github.com/Escape9002/Informatik/tree/main/StartLearning)
 ### Status: Finished
 First Project in School. Two Players can introduce them self and play a game against each other.
 The game consists of (a) simple Random function(s).
@@ -15,7 +15,7 @@ The game consists of (a) simple Random function(s).
 
 
 
-## JavaWillSpielen
+## [JavaWillSpielen](https://github.com/Escape9002/Informatik/tree/main/JavaWillSpielen)
 ### Status: Running
 
 Programming a game! Let's see were it get's us!
@@ -25,7 +25,7 @@ Programming a game! Let's see were it get's us!
 - first principles of object oriented prog.
 
 
-## Datenmanagement 
+## [Datenmanagement](https://github.com/Escape9002/Informatik/tree/main/Datenmanagement) 
 ### Status : Running
 
 Files stehen einmal für SQL Island und einmal für SQL City Murder Mystery. Tippen, tippen, Lösung finden
@@ -33,7 +33,7 @@ Files stehen einmal für SQL Island und einmal für SQL City Murder Mystery. Tip
 - SQL Datenbanken und vor allem die Befehle kennenlernen! 
 - FUN
 
-## KlausurenVol1
+## [KlausurenVol1](https://github.com/Escape9002/Informatik/tree/main/KlausurVol1)
 ### Status: Finished
 
 Training für Klausur
@@ -41,7 +41,7 @@ Training für Klausur
 - Vererbung von Funktionen, Informationen
 - Constructor überladen
 
-## Running Wilbert 2.0
+## [RunningWilber2.0](https://github.com/Escape9002/Informatik/tree/main/RunningWilbert2.0)
 
 Full blown Game or smth
 
