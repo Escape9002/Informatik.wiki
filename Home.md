@@ -9,7 +9,6 @@ _(Ctrl + F11 starts everything!)_
 First Project in School. Two Players can introduce them self and play a game against each other.
 The game consists of (a) simple Random function(s).
 
-### Learning gains: 
 - First Class
 - Giving Variables to classes
 - FUN
@@ -21,9 +20,30 @@ The game consists of (a) simple Random function(s).
 
 Programming a game! Let's see were it get's us!
 
-### Learning gains: 
-- everything I guess 
-- even more FUN
+- navigation via vektoren
+- FirstGameObjects and Classes
+- first principles of object oriented prog.
 
 
+## Datenmanagement 
+### Status : Running
+
+Files stehen einmal für SQL Island und einmal für SQL City Murder Mystery. Tippen, tippen, Lösung finden
+
+- SQL Datenbanken und vor allem die Befehle kennenlernen! 
+- FUN
+
+## KlausurenVol1
+### Status: Finished
+
+Training für Klausur
+
+- Vererbung von Funktionen, Informationen
+- Constructor überladen
+
+## Running Wilbert 2.0
+
+Full blown Game or smth
+
+- Setz mal zsm was wir bis jetzt haben ^^
 
